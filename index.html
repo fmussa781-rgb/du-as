@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Powerful Duas for Ramadan | Transform Your Life</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-dark: #0f172a; /* Deep elegant dark blue/black */
+      --bg-card: #1e293b; /* Slightly lighter for sections */
+      --primary: #10b981; /* Glowing Emerald Green */
+      --accent: #fbbf24; /* Rich Gold */
+      --accent-hover: #f59e0b;
+      --text-main: #e2e8f0; /* Soft White */
+      --text-muted: #94a3b8; /* Light Grey */
+      --danger: #ef4444; /* Soft Red for pain points */
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      background: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.8;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      color: var(--text-main);
+      margin-top: 0;
+      line-height: 1.3;
+    }
+
+    /* Highlighting text */
+    .text-gold { color: var(--accent); font-weight: 800; }
+    .text-green { color: var(--primary); font-weight: 800; }
+    .text-red { color: var(--danger); font-style: italic; }
+    .bg-highlight {
+      background: rgba(251, 191, 36, 0.1);
+      padding: 2px 6px;
+      border-radius: 4px;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    .container {
+      max-width: 750px;
+      margin: 0 auto;
+      background: var(--bg-dark);
+      overflow: hidden;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      text-align: center;
+      padding: 60px 30px 40px 30px;
+      background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+      border-bottom: 1px solid #334155;
+    }
+    .hero h1 {
+      font-size: 2.8em;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 1.2em;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 30px auto;
+    }
+
+    /* MOCKUP PLACEHOLDER */
+    .book-mockup {
+      width: 240px;
+      height: 320px;
+      margin: 0 auto 20px auto;
+      background: linear-gradient(135deg, #064e3b, #022c22);
+      border: 2px solid var(--accent);
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 40px rgba(16, 185, 129, 0.2);
+      color: var(--accent);
+      font-family: 'Playfair Display', serif;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+    .book-mockup::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 10%; width: 5px; height: 100%;
+      background: rgba(255,255,255,0.1);
+    }
+
+    /* SECTIONS */
+    .section {
+      padding: 50px 40px;
+      border-bottom: 1px solid #1e293b;
+    }
+    
+    .card-box {
+      background: var(--bg-card);
+      border-left: 4px solid var(--primary);
+      padding: 30px;
+      border-radius: 0 12px 12px 0;
+      margin: 30px 0;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    ul.pain-list li {
+      position: relative;
+      padding-left: 35px;
+      margin-bottom: 20px;
+      color: var(--text-muted);
+    }
+    ul.pain-list li::before {
+      content: "✗";
+      position: absolute;
+      left: 0;
+      color: var(--danger);
+      font-weight: bold;
+      font-size: 1.2em;
+    }
+
+    ul.benefit-list li {
+      position: relative;
+      padding-left: 35px;
+      margin-bottom: 20px;
+      font-size: 1.1em;
+    }
+    ul.benefit-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: bold;
+      font-size: 1.3em;
+    }
+
+    /* TESTIMONIALS */
+    .testimonial {
+      background: var(--bg-card);
+      padding: 25px;
+      margin: 20px 0;
+      border-radius: 12px;
+      border: 1px solid #334155;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    .testi-img {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+      object-fit: cover;
+    }
+    .testi-content {
+      flex: 1;
+    }
+    .stars {
+      color: var(--accent);
+      margin-bottom: 5px;
+      font-size: 1.1em;
+      letter-spacing: 2px;
+    }
+    .testimonial p {
+      font-style: italic;
+      margin: 0 0 10px 0;
+      color: var(--text-main);
+      font-size: 0.95em;
+    }
+    .testimonial strong {
+      color: var(--text-muted);
+      font-size: 0.85em;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* CALL TO ACTION */
+    .cta-container {
+      text-align: center;
+      padding: 50px 30px;
+      background: linear-gradient(to bottom, #1e293b, #0f172a);
+      border-top: 1px solid #334155;
+      border-bottom: 1px solid #334155;
+      margin: 20px 0;
+    }
+    .btn {
+      display: inline-block;
+      padding: 20px 45px;
+      background: var(--accent);
+      color: #000000;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.2em;
+      border-radius: 50px;
+      box-shadow: 0 0 25px rgba(251, 191, 36, 0.5);
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      width: 80%;
+      max-width: 400px;
+    }
+    .btn:hover {
+      background: var(--accent-hover);
+      transform: scale(1.05);
+      box-shadow: 0 0 40px rgba(251, 191, 36, 0.7);
+    }
+    .price {
+      font-size: 2em;
+      font-weight: 800;
+      color: var(--text-main);
+      margin: 15px 0;
+      font-family: 'Playfair Display', serif;
+    }
+    .secure-checkout {
+      display: block;
+      font-size: 0.85em;
+      color: var(--primary);
+      margin-top: 15px;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85em;
+      color: #475569;
+      padding: 40px 20px;
+    }
+
+    @media (max-width: 600px) {
+      .testimonial { flex-direction: column; text-align: center; }
+      .hero h1 { font-size: 2.2em; }
+      .btn { width: 90%; padding: 18px 20px; font-size: 1.1em; }
+      .section { padding: 40px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="hero">
+      <h1>Are You Making Du’a…<br>Or Just <span class="text-gold">Repeating Empty Words?</span></h1>
+      
+      <div class="book-mockup">
+        <span style="font-size: 2em; margin-bottom: 10px;">🌙</span>
+        <span style="font-size: 1.4em; font-weight: 800; color: white;">POWERFUL DU'AS</span>
+        <span style="font-size: 1em; font-weight: 400; color: #fbbf24; margin-top: 5px;">For Real Life Problems</span>
+      </div>
+
+      <p>Ramadan is slipping away. The fasting ends. And that heavy feeling remains: <span class="text-red">“I wasted another Ramadan.”</span></p>
+    </div>
+
+    <div class="section">
+      <h2 style="text-align: center; font-size: 2em;">The Silent Struggle</h2>
+      <p style="text-align: center; color: var(--text-muted); margin-bottom: 30px;">Be honest with yourself. Does this sound familiar?</p>
+      
+      <ul class="pain-list">
+        <li>You raise your hands to make du’a, but your mind is worrying about tomorrow.</li>
+        <li>You repeat the same Arabic words every year, but feel <strong style="color: white;">zero emotional connection</strong>.</li>
+        <li>You are drowning in real problems (anxiety, debt, broken relationships), but don't know exactly <em>how</em> to ask Allah to fix them.</li>
+        <li>You see others crying in Sujood, and you wonder: <em>"Why can't I feel that?"</em></li>
+      </ul>
+      
+      <div class="card-box" style="border-left-color: var(--danger); background: rgba(239, 68, 68, 0.05);">
+        <p style="margin: 0; font-size: 1.1em;">
+          <strong>Listen closely:</strong> This is <span class="text-red">not a lack of faith</span> on your part. It is simply a lack of direction. You were never taught <em>what</em> to say when your heart is heavy.
+        </p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 style="font-size: 2.2em;">The <span class="text-gold">Hidden Secret</span> of Ramadan</h2>
+      <p>Ramadan is the golden window when the doors of the heavens are wide open. Du’as are accepted now in a way they are not at any other time of the year.</p>
+      
+      <p>But here is the truth that changes everything:</p>
+      
+      <p style="font-size: 1.3em; text-align: center; margin: 30px 0;" class="text-green">
+        "The right Du’a, made at the exact right moment, with the right understanding... <span class="bg-highlight">changes absolutely everything.</span>"
+      </p>
+    </div>
+
+    <div class="section" style="background: var(--bg-card);">
+      <h2>📘 The Ultimate Guide For Your Heart</h2>
+      <p>This is not a giant encyclopedia of history. This is an <strong>emergency toolkit for your soul</strong>. A practical, step-by-step guide with authentic du’as curated for modern struggles.</p>
+      
+      <ul class="benefit-list" style="margin-top: 30px;">
+        <li><strong>Authentic Arabic:</strong> Accurate text directly from the Sunnah.</li>
+        <li><strong>Deep Translations:</strong> Understand exactly what you are asking Allah for.</li>
+        <li><strong>The "Why":</strong> Explanations of the specific life problem each du'a solves.</li>
+        <li><strong>Timing Strategy:</strong> Exactly <em>when</em> to say them (before Iftar, in Sujood, during the last 10 nights).</li>
+      </ul>
+    </div>
+
+    <div class="cta-container">
+      <h2 style="font-size: 2em; margin-bottom: 10px;">Stop Wasting Your Du'as</h2>
+      <p style="color: var(--text-muted); margin-bottom: 30px;">Get instant access to the guide and transform your connection with Allah today.</p>
+      
+      <a href="https://www.paypal.com/ncp/payment/JCRQ9GF8S8CP8" target="_blank" class="btn">
+        Unlock The Du'as Now
+      </a>
+      <span class="secure-checkout">🔒 Instant Download • One-Time Secure Payment</span>
+    </div>
+
+    <div class="section">
+      <h2 style="text-align: center;">Inside, you'll discover specific Du’as to instantly target:</h2>
+      
+      <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; margin-top: 30px;">
+        <span style="background: rgba(16, 185, 129, 0.1); border: 1px solid var(--primary); padding: 10px 20px; border-radius: 50px; color: var(--text-main);">Anxiety & Depression</span>
+        <span style="background: rgba(16, 185, 129, 0.1); border: 1px solid var(--primary); padding: 10px 20px; border-radius: 50px; color: var(--text-main);">Crushing Debt</span>
+        <span style="background: rgba(16, 185, 129, 0.1); border: 1px solid var(--primary); padding: 10px 20px; border-radius: 50px; color: var(--text-main);">Pornography / Bad Habits</span>
+        <span style="background: rgba(16, 185, 129, 0.1); border: 1px solid var(--primary); padding: 10px 20px; border-radius: 50px; color: var(--text-main);">Marriage Issues</span>
+        <span style="background: rgba(16, 185, 129, 0.1); border: 1px solid var(--primary); padding: 10px 20px; border-radius: 50px; color: var(--text-main);">Guilt from Past Sins</span>
+      </div>
+    </div>
+
+    <div class="section" style="background: var(--bg-card);">
+      <h2 style="text-align: center; margin-bottom: 40px;">Muslims Are Already Changing Their Lives</h2>
+
+      <div class="testimonial">
+        <img src="https://i.pravatar.cc/150?img=11" alt="Ahmed" class="testi-img">
+        <div class="testi-content">
+          <div class="stars">★★★★★</div>
+          <p>“I used to just stare at the wall waiting for Maghrib. This guide gave me the exact words my heart was trying to say but couldn't. I actually cried making du'a for the first time in 5 years.”</p>
+          <strong>— Ahmed T.</strong>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <img src="https://i.pravatar.cc/150?img=5" alt="Fatima" class="testi-img">
+        <div class="testi-content">
+          <div class="stars">★★★★★</div>
+          <p>“I printed the debt and anxiety du'as and read them after every Fajr. SubhanAllah, not only did my anxiety drop, but my mindset completely shifted. Worth 100x the price.”</p>
+          <strong>— Fatima R.</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-container" style="background: radial-gradient(circle at top, #1e293b 0%, #0f172a 100%);">
+      <h2 style="font-size: 2.5em; color: var(--accent);">Ramadan Does Not Wait</h2>
+      <p style="font-size: 1.2em; max-width: 500px; margin: 0 auto;">Every day that passes is a missed opportunity for a miracle. Imagine reaching Eid knowing you left nothing on the table.</p>
+      
+      <div class="price">$4.99</div>
+      <p style="color: var(--text-muted); margin-top: -10px; margin-bottom: 30px;">(Less than the cost of a coffee or one Iftar meal)</p>
+      
+      <a href="https://www.paypal.com/ncp/payment/JCRQ9GF8S8CP8" target="_blank" class="btn">
+        Yes, I Want The Guide Now
+      </a>
+      <span class="secure-checkout">🔒 100% Secure Checkout via PayPal</span>
+    </div>
+
+    <footer>
+      <p>This guide does not promise magic. It offers clarity, direction, and a method to realign your heart with Allah.</p>
+      <p>© 2024 Ramadan Duas Guide. All rights reserved.</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
